@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Workhub</title>
     @routes
-    @vite('resources/js/app.ts')
+    @vite(['resources/css/app.css', 'resources/js/app.ts'])
     <x-inertia::head/>
 </head>
 <body>
