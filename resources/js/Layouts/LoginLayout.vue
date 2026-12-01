@@ -22,7 +22,7 @@ defineSlots<{
         </div>
         <div id="login-form-container" class="absolute inset-y-0 right-0 w-full md:w-1/2 lg:w-1/3">
             <div
-                id="login-form-card" class="flex justify-center items-center h-full w-full rounded bg-white p-6 lg:p-10 xl:p-12 shadow-xl overflow-y-auto"
+                id="login-form-card" class="flex justify-center items-center h-full w-full rounded bg-white/70 backdrop-blur-sm p-6 lg:p-10 xl:p-12 shadow-xl overflow-y-auto"
             >
                 <div id="login-form" class="w-full">
                     <slot/>

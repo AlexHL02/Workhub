@@ -63,15 +63,12 @@ defineOptions({
         </div>
 
         <!-- Divider -->
-        <div class="relative my-7 lg:my-8">
-            <div class="absolute inset-0 flex items-center" aria-hidden="true">
-                <div class="w-full border-t border-gray-200" />
-            </div>
-            <div class="relative flex justify-center text-xs font-medium text-gray-500">
-                <span class="bg-white px-3">
+        <div class="my-7 flex items-center gap-3 lg:my-8">
+            <div class="h-px flex-1 bg-gray-300/80" aria-hidden="true" />
+                <span class="text-xs font-medium text-gray-600">
                     {{ $t('login.divider') }}
                 </span>
-            </div>
+            <div class="h-px flex-1 bg-gray-300/80" aria-hidden="true" />
         </div>
 
         <!-- Email & Password login -->
